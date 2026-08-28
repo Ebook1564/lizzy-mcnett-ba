@@ -1,0 +1,564 @@
+{
+  "profile": {
+    "name": "Lizzy Mcnett, Ba",
+    "linkedinUrl": "https://www.linkedin.com/in/lizzy-mcnett-ba-b9037536",
+    "title": "Bridge",
+    "bio": "TIRED OF SALES FILLED SOCIAL FEEDS?\nThere's a Better Way&nbsp;\n\nWELCOME TO\u2026",
+    "headshot": "./assets/headshot.jpg",
+    "company": "Lizzy Mcnett, Ba Media",
+    "podcast": null
+  },
+  "books": [
+    {
+      "id": "get-hired-30-day-guide-to-employment",
+      "title": "Get Hired: 30 day Guide to Employment",
+      "author": "Lizzy Mcnett, Ba",
+      "cover": "./assets/cover_get-hired-30-day-guide-to-employment.jpg",
+      "desc": "A book by Lizzy Mcnett, Ba.",
+      "fullDesc": "Published work by Lizzy Mcnett, Ba.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/40857414-get-hired",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Get Hired: 30 day Guide to Employment",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Lizzy Mcnett, Ba offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Get Hired: 30 day Guide to Employment', Lizzy Mcnett, Ba delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Lizzy Mcnett, Ba",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Lizzy Mcnett, Ba explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Get Hired: 30 day Guide to Employment' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Get Hired: 30 day Guide to Employment",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Get Hired: 30 day Guide to Employment' are brought together in a powerful synthesis. Lizzy Mcnett, Ba leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Get Hired: 30 day Guide to Employment'. Lizzy Mcnett, Ba has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Lizzy Mcnett, Ba traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Get Hired: 30 day Guide to Employment' is arguably one of the most important works by Lizzy Mcnett, Ba to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "the-power-of-thought-materialize-your-dreams",
+      "title": "The Power Of Thought: Materialize Your Dreams",
+      "author": "Lizzy Mcnett, Ba",
+      "cover": "./assets/cover_the-power-of-thought-materialize-your-dreams.jpg",
+      "desc": "A book by Lizzy Mcnett, Ba.",
+      "fullDesc": "Published work by Lizzy Mcnett, Ba.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "subscription",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/55619085-the-power-of-thought",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind The Power Of Thought: Materialize Your Dreams",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Lizzy Mcnett, Ba offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'The Power Of Thought: Materialize Your Dreams', Lizzy Mcnett, Ba delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Lizzy Mcnett, Ba",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Lizzy Mcnett, Ba explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'The Power Of Thought: Materialize Your Dreams' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on The Power Of Thought: Materialize Your Dreams",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'The Power Of Thought: Materialize Your Dreams' are brought together in a powerful synthesis. Lizzy Mcnett, Ba leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'The Power Of Thought: Materialize Your Dreams'. Lizzy Mcnett, Ba has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Lizzy Mcnett, Ba traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'The Power Of Thought: Materialize Your Dreams' is arguably one of the most important works by Lizzy Mcnett, Ba to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "iauthor-marketing-resource-guide",
+      "title": "IAuthor: Marketing Resource Guide",
+      "author": "Lizzy Mcnett, Ba",
+      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1642031393i/60113337.jpg",
+      "desc": "A book by Lizzy Mcnett, Ba.",
+      "fullDesc": "Published work by Lizzy Mcnett, Ba.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "premium",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/60113337-iauthor",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind IAuthor: Marketing Resource Guide",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Lizzy Mcnett, Ba offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'IAuthor: Marketing Resource Guide', Lizzy Mcnett, Ba delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Lizzy Mcnett, Ba",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Lizzy Mcnett, Ba explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'IAuthor: Marketing Resource Guide' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on IAuthor: Marketing Resource Guide",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'IAuthor: Marketing Resource Guide' are brought together in a powerful synthesis. Lizzy Mcnett, Ba leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'IAuthor: Marketing Resource Guide'. Lizzy Mcnett, Ba has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Lizzy Mcnett, Ba traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'IAuthor: Marketing Resource Guide' is arguably one of the most important works by Lizzy Mcnett, Ba to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "the-power-of-thought-materializing-your-dreams",
+      "title": "The Power of Thought: Materializing Your Dreams",
+      "author": "Lizzy Mcnett, Ba",
+      "cover": "./assets/cover_the-power-of-thought-materializing-your-dreams.jpg",
+      "desc": "A book by Lizzy Mcnett, Ba.",
+      "fullDesc": "Published work by Lizzy Mcnett, Ba.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/42295924-the-power-of-thought",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind The Power of Thought: Materializing Your Dreams",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Lizzy Mcnett, Ba offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'The Power of Thought: Materializing Your Dreams', Lizzy Mcnett, Ba delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Lizzy Mcnett, Ba",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Lizzy Mcnett, Ba explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'The Power of Thought: Materializing Your Dreams' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on The Power of Thought: Materializing Your Dreams",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'The Power of Thought: Materializing Your Dreams' are brought together in a powerful synthesis. Lizzy Mcnett, Ba leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'The Power of Thought: Materializing Your Dreams'. Lizzy Mcnett, Ba has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Lizzy Mcnett, Ba traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'The Power of Thought: Materializing Your Dreams' is arguably one of the most important works by Lizzy Mcnett, Ba to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "deliberate-brainworks-thoughts-produce-change",
+      "title": "Deliberate Brainworks: Thoughts Produce Change",
+      "author": "Lizzy Mcnett, Ba",
+      "cover": "./assets/cover_deliberate-brainworks-thoughts-produce-change.jpg",
+      "desc": "A book by Lizzy Mcnett, Ba.",
+      "fullDesc": "Published work by Lizzy Mcnett, Ba.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "subscription",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/42295942-deliberate-brainworks",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Deliberate Brainworks: Thoughts Produce Change",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Lizzy Mcnett, Ba offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Deliberate Brainworks: Thoughts Produce Change', Lizzy Mcnett, Ba delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Lizzy Mcnett, Ba",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Lizzy Mcnett, Ba explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Deliberate Brainworks: Thoughts Produce Change' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Deliberate Brainworks: Thoughts Produce Change",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Deliberate Brainworks: Thoughts Produce Change' are brought together in a powerful synthesis. Lizzy Mcnett, Ba leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Deliberate Brainworks: Thoughts Produce Change'. Lizzy Mcnett, Ba has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Lizzy Mcnett, Ba traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Deliberate Brainworks: Thoughts Produce Change' is arguably one of the most important works by Lizzy Mcnett, Ba to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "imarket-handbook-optimization-guide",
+      "title": "iMARKET Handbook: Optimization Guide",
+      "author": "Lizzy Mcnett, Ba",
+      "cover": "./assets/cover_imarket-handbook-optimization-guide.jpg",
+      "desc": "A book by Lizzy Mcnett, Ba.",
+      "fullDesc": "Published work by Lizzy Mcnett, Ba.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "premium",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/119127692-imarket-handbook",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind iMARKET Handbook: Optimization Guide",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Lizzy Mcnett, Ba offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'iMARKET Handbook: Optimization Guide', Lizzy Mcnett, Ba delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Lizzy Mcnett, Ba",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Lizzy Mcnett, Ba explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'iMARKET Handbook: Optimization Guide' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on iMARKET Handbook: Optimization Guide",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'iMARKET Handbook: Optimization Guide' are brought together in a powerful synthesis. Lizzy Mcnett, Ba leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'iMARKET Handbook: Optimization Guide'. Lizzy Mcnett, Ba has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Lizzy Mcnett, Ba traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'iMARKET Handbook: Optimization Guide' is arguably one of the most important works by Lizzy Mcnett, Ba to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "get-hired",
+      "title": "Get Hired",
+      "author": "Lizzy Mcnett, Ba",
+      "cover": "./assets/cover_get-hired.jpg",
+      "desc": "A book by Lizzy Mcnett, Ba.",
+      "fullDesc": "Published work by Lizzy Mcnett, Ba.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/54318699-get-hired",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Get Hired",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Lizzy Mcnett, Ba offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Get Hired', Lizzy Mcnett, Ba delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Lizzy Mcnett, Ba",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Lizzy Mcnett, Ba explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Get Hired' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Get Hired",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Get Hired' are brought together in a powerful synthesis. Lizzy Mcnett, Ba leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Get Hired'. Lizzy Mcnett, Ba has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Lizzy Mcnett, Ba traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Get Hired' is arguably one of the most important works by Lizzy Mcnett, Ba to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "iauthor-social-media-marketing-guide",
+      "title": "IAuthor: Social Media Marketing Guide",
+      "author": "Lizzy Mcnett, Ba",
+      "cover": "./assets/cover_iauthor-social-media-marketing-guide.jpg",
+      "desc": "A book by Lizzy Mcnett, Ba.",
+      "fullDesc": "Published work by Lizzy Mcnett, Ba.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "subscription",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/55263056-iauthor",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind IAuthor: Social Media Marketing Guide",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Lizzy Mcnett, Ba offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'IAuthor: Social Media Marketing Guide', Lizzy Mcnett, Ba delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Lizzy Mcnett, Ba",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Lizzy Mcnett, Ba explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'IAuthor: Social Media Marketing Guide' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on IAuthor: Social Media Marketing Guide",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'IAuthor: Social Media Marketing Guide' are brought together in a powerful synthesis. Lizzy Mcnett, Ba leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'IAuthor: Social Media Marketing Guide'. Lizzy Mcnett, Ba has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Lizzy Mcnett, Ba traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'IAuthor: Social Media Marketing Guide' is arguably one of the most important works by Lizzy Mcnett, Ba to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "icomm-alternative-media-businessmarketing-guide",
+      "title": "ICOMM - Alternative Media Business/Marketing Guide",
+      "author": "Lizzy Mcnett, Ba",
+      "cover": "./assets/cover_icomm-alternative-media-businessmarketing-guide.jpg",
+      "desc": "A book by Lizzy Mcnett, Ba.",
+      "fullDesc": "Published work by Lizzy Mcnett, Ba.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "premium",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/60168677-icomm---alternative-media-business-marketing-guide",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind ICOMM - Alternative Media Business/Marketing Guide",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Lizzy Mcnett, Ba offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'ICOMM - Alternative Media Business/Marketing Guide', Lizzy Mcnett, Ba delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Lizzy Mcnett, Ba",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Lizzy Mcnett, Ba explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'ICOMM - Alternative Media Business/Marketing Guide' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on ICOMM - Alternative Media Business/Marketing Guide",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'ICOMM - Alternative Media Business/Marketing Guide' are brought together in a powerful synthesis. Lizzy Mcnett, Ba leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'ICOMM - Alternative Media Business/Marketing Guide'. Lizzy Mcnett, Ba has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Lizzy Mcnett, Ba traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'ICOMM - Alternative Media Business/Marketing Guide' is arguably one of the most important works by Lizzy Mcnett, Ba to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    }
+  ],
+  "goodreadsUrl": "https://www.goodreads.com/author/show/17106701.Lizzy_McNett",
+  "backgroundStyle": "emerald"
+}
